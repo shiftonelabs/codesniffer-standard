@@ -1,6 +1,7 @@
 {
     "name": "shiftonelabs/codesniffer-standard",
     "description": "CodeSniffer standard to add a few extra checks not contained in PSR-2.",
+    "type": "phpcodesniffer-standard",
     "keywords": ["ShiftOneLabs", "coding standard", "phpcs"],
     "homepage": "https://github.com/shiftonelabs/codesniffer-standard",
     "license": "MIT",
